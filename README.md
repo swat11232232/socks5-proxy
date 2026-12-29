@@ -1,4 +1,3 @@
-**Discord-сервер:** [Ссылка](https://discord.gg/DREyTmZ4D)
 
 # socks5-proxy
 
